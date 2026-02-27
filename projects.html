@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Rohit Rathore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #050505;
+      --card-bg: rgba(255, 255, 255, 0.03);
+      --accent: #00f2fe;
+      --accent-grad: linear-gradient(90deg, #00f2fe, #4facfe);
+      --text-main: #ffffff;
+      --text-dim: #b0b0b0;
+      --glass: rgba(255, 255, 255, 0.05);
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(5, 5, 5, 0.8);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.2rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      background: var(--accent-grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    nav a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    nav .active {
+      color: var(--accent);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 0.8rem;
+      transition: all 0.3s;
+    }
+
+    .btn-outline:hover {
+      background: var(--glass);
+      transform: translateY(-2px);
+    }
+
+    main {
+      padding-top: 8rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding-left: 2rem;
+      padding-right: 2rem;
+      padding-bottom: 6rem;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .subtitle {
+      color: var(--text-dim);
+      text-align: center;
+      margin-bottom: 4rem;
+      font-size: 1.1rem;
+    }
+
+    .projects-container {
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+    }
+
+    .project-card {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 2rem;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 2.5rem;
+      transition: all 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .project-info h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      text-align: left;
+    }
+
+    .project-tags {
+      display: flex;
+      gap: 0.8rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      background: var(--glass);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .project-desc {
+      color: var(--text-dim);
+      margin-bottom: 2rem;
+    }
+
+    .links {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .links a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .links a:hover {
+      color: var(--accent);
+    }
+
+    footer {
+      padding: 4rem 2rem;
+      text-align: center;
+      border-top: 1px solid var(--border);
+      color: var(--text-dim);
+    }
+
+    @media (max-width: 900px) {
+      .project-card {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">ROHIT RATHORE.</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="Rohit Resume1.pdf" class="btn-outline" target="_blank">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Selected <span>Projects</span></h1>
+    <p class="subtitle">A curation of my professional work and experimental builds.</p>
+
+    <div class="projects-container">
+      <!-- FitZone -->
+      <article class="project-card">
+        <div
+          style="background: linear-gradient(135deg, #ff5000, #ff8000); border-radius: 12px; height: 180px; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
+          🏋️</div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">MERN Stack</span>
+          </div>
+          <h2>FitZone Fitness Club</h2>
+          <p class="project-desc">A comprehensive fitness management application featuring 6 distinct pages, local image
+            optimization, and a robust member management interface.</p>
+          <div class="links">
+            <a href="https://rohit714786.github.io/Fitness-Club" target="_blank">Live Demo &#129125;</a>
+            <a href="https://github.com/Rohit714786/Fitness-Club" target="_blank">GitHub Repo &#129125;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Personal Portfolio -->
+      <article class="project-card">
+        <div
+          style="background: linear-gradient(135deg, #93278f, #0071bc); border-radius: 12px; height: 180px; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
+          ⚡</div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Interactive</span>
+          </div>
+          <h2>Personal Portfolio</h2>
+          <p class="project-desc">This very site! A premium, responsive 4-page portfolio built using semantic HTML
+            structure and a custom-designed inline CSS system for zero-dependency performance.</p>
+          <div class="links">
+            <a href="index.html">View Local Build &#129125;</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Rohit Rathore. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
